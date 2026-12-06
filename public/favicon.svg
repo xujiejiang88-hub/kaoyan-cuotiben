@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="错题本">
+  <rect width="64" height="64" rx="14" fill="#1a3c32"/>
+  <rect x="14" y="12" width="34" height="40" rx="4" fill="#f3eee4"/>
+  <path d="M40 12h4a4 4 0 0 1 4 4v6l-8-2z" fill="#e4d8c4"/>
+  <path d="M20 24h20M20 31h16M20 38h18" stroke="#c9bfae" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="44" cy="44" r="10" fill="#c23b2e"/>
+  <path d="M40 40l8 8M48 40l-8 8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>
